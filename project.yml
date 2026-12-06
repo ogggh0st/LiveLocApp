@@ -1,0 +1,31 @@
+name: LiveLocApp
+targets:
+  LiveLocApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - LiveLocApp
+    resources:
+      - LiveLocApp/Resources/Info.plist
+    settings:
+      base:
+        INFOPLIST_FILE: LiveLocApp/Resources/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.liveloc.app
+        SWIFT_VERSION: 5.9
+        IPHONEOS_DEPLOYMENT_TARGET: 17.0
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+    schemes:
+      LiveLocApp:
+        build:
+          targets:
+            LiveLocApp: all
+        run:
+          config: Debug
+        archive:
+          config: Release
+options:
+  minimumXcodeGenVersion: 2.38
+  createIntermediateGroups: true
