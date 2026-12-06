@@ -33,6 +33,7 @@ jobs:
             -destination generic/platform=iOS \
             -archivePath build/LiveLocApp.xcarchive \
             DEVELOPMENT_TEAM="${{ steps.teamid.outputs.team_id }}" \
+            -allowProvisioningUpdates \
             archive
       - name: Export IPA
         run: |
